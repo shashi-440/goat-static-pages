@@ -12,6 +12,16 @@ import heroSharedRoomImg from "../../assets/hero-shared-room.jpg";
 import heroLivingRoomImg from "../../assets/hero-living-room.jpg";
 import heroDuskImg from "../../assets/hero-dusk.jpg";
 import heroDeskImg from "../../assets/hero-bg.jpg";
+// 1672px at source, encoded at native size (q82, 4:4:4 chroma): they soften a
+// little at full-bleed until higher-resolution originals exist.
+import heroCampusWindowImg from "../../assets/hero-campus-window.jpg";
+import heroBrickStudioImg from "../../assets/hero-brick-studio.jpg";
+import heroTownhouseImg from "../../assets/hero-townhouse.jpg";
+import heroBayWindowImg from "../../assets/hero-bay-window.jpg";
+import heroLeafSketchImg from "../../assets/hero-leaf-sketch.jpg";
+import heroAtticLoftImg from "../../assets/hero-attic-loft.jpg";
+import heroBlueTableImg from "../../assets/hero-blue-table.jpg";
+import heroSketchbookImg from "../../assets/hero-sketchbook.jpg";
 import avatar1 from "../../assets/testimonial-avatar-1.png";
 import avatar2 from "../../assets/testimonial-avatar-2.png";
 import avatar3 from "../../assets/testimonial-avatar-3.png";
@@ -66,6 +76,54 @@ const HERO_OPTIONS = [
     label: "Desk",
     src: heroDeskImg,
     alt: "A student working at a desk in their room, with a laptop, notes and a shelf of books behind them",
+  },
+  {
+    id: "campus-window",
+    label: "Campus window",
+    src: heroCampusWindowImg,
+    alt: "A student taking notes at a long desk in a sunlit room, with birch trees and the campus outside the window",
+  },
+  {
+    id: "brick-studio",
+    label: "Brick studio",
+    src: heroBrickStudioImg,
+    alt: "A student writing at a window desk in a brick-walled studio room overlooking the residence courtyard",
+  },
+  {
+    id: "townhouse",
+    label: "Townhouse",
+    src: heroTownhouseImg,
+    alt: "A student reading at a round table by the sash windows of a period townhouse room",
+  },
+  {
+    id: "bay-window",
+    label: "Bay window",
+    src: heroBayWindowImg,
+    alt: "A student reading at a table in a sunlit room with a bay window onto a garden square",
+  },
+  {
+    id: "leaf-sketch",
+    label: "Leaf sketch",
+    src: heroLeafSketchImg,
+    alt: "A student sketching a leaf from a botany book at her desk, with the campus quad through the window",
+  },
+  {
+    id: "attic-loft",
+    label: "Attic loft",
+    src: heroAtticLoftImg,
+    alt: "A student taking notes at a round table in a sunlit attic room overlooking London rooftops",
+  },
+  {
+    id: "blue-table",
+    label: "Blue table",
+    src: heroBlueTableImg,
+    alt: "A student reading at a blue drop-leaf table in a bay window looking onto a garden",
+  },
+  {
+    id: "sketchbook",
+    label: "Sketchbook",
+    src: heroSketchbookImg,
+    alt: "A student drawing in a sketchbook at a long wooden desk in a brick-walled studio by tall windows",
   },
 ];
 // Distance (px) over which the hero image eases from full-bleed to contained.
